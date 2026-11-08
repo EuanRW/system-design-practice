@@ -21,7 +21,7 @@ Example:
 
 ## 2. Requirements
 
-### Functional Requirements
+### Functional Requirements Discovery
 
 List the main capabilities the system must support.
 
@@ -37,20 +37,38 @@ Examples:
 
 Prioritize the requirements that matter most to the design.
 
-### Non-Functional Requirements
+### Non-Functional Requirements (NFR) Discovery
 
-Define the system qualities that matter.
+| Area | Key Question |
+|---|---|
+| Performance | How quickly should the system respond, and what user volumes are expected? |
+| Availability | What uptime is required, and when can downtime be tolerated? |
+| Scalability | What growth in users, transactions or data should we anticipate? |
+| Security | What authentication, access control and encryption requirements apply? |
+| Compliance | Are there regulatory, data protection or data retention requirements? |
+| Usability | What accessibility, device and browser requirements must be supported? |
+| Integration | Which external systems must we integrate with, and what happens if they fail? |
+| Reliability | What are the backup, recovery and disaster recovery expectations? |
+| Support | What monitoring, support hours and incident response SLAs are required? |
+| Maintainability | Who will maintain the solution, and how frequently will it be updated? |
 
-Examples:
+PASS
+CUI 
+RSM
 
-* High availability
-* Low latency
-* Scalability
-* Durability
-* Consistency
-* Fault tolerance
-* Security
-* Global availability
+### Follow-up Questions
+
+- Are there existing organisational standards or constraints we must adhere to?
+- What would constitute unacceptable system performance or behaviour?
+- How will we measure and verify that these requirements have been met?
+
+### Key Consideration
+
+Ensure NFRs are specific, measurable and testable. Avoid vague statements such as "the system must be fast".
+
+For example:
+- Vague: The system should be fast.
+- Measurable: 95% of requests must complete within 2 seconds under 1,000 concurrent users.
 
 Where possible, define measurable targets.
 
