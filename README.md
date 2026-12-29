@@ -16,6 +16,7 @@ The goal of this repository is to practice breaking down real-world products int
 | 06 | [Order Management](./order-management)           | State machines, inventory, distributed transactions, event sourcing     |
 | 07 | [Notification Platform](./notification-platform) | Queues, rate limiting, retries, prioritization, multi-channel delivery  |
 | 08 | [Search Engine](./search-engine)                 | Crawling, indexing, ranking, inverted indexes, distributed search       |
+| 09 | [Tutor Booking System](./booking-system)          | Tutor discovery, availability, lesson scheduling, reservations           |
 
 ## Approach
 
@@ -95,7 +96,9 @@ system-design-practice/
 │   └── README.md
 ├── notification-platform/
 │   └── README.md
-└── search-engine/
+├── search-engine/
+│   └── README.md
+└── booking-system/
     └── README.md
 ```
 
@@ -161,6 +164,7 @@ The focus of these exercises is not to reproduce the architecture of an existing
 * [ ] Order Management
 * [ ] Notification Platform
 * [ ] Search Engine
+* [ ] Tutor Booking System
 
 ## Contributing
 
